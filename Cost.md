@@ -1,4 +1,5 @@
 9 panels, each with 4 cells, for a total of 36 cells (3*3)
+
 Size is 17 by 17 feet.
 
 'Virtual' resolution of 48x48 via sub-cell addressing.
