@@ -13,3 +13,7 @@ Total power consumption 80A at 12V
 256 pressure-sensitive switches for interactive functions, refreshed 70 times a second
 
 Capable of 40 frames per second via Art-Net
+
+Normal Cost for this: 1000+ USD
+
+Cost based on the materials (made in China) above: 200+ USD ~~
