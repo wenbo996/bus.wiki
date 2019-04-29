@@ -14,6 +14,6 @@ Total power consumption 80A at 12V
 
 Capable of 40 frames per second via Art-Net
 
-Normal Cost for this: 1000+ USD
+Normal Cost for this: 1000+USD (cheapest you can get)
 
-Cost based on the materials (made in China) above: 200+ USD ~~
+Cost based on the materials (made in China) above: 200+USD ~~
